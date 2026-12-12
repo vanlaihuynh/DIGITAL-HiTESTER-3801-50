@@ -22,5 +22,5 @@ DIGITAL HiTESTER handheld digital multimeter 3801-50
 <img width="2560" height="1183" alt="1797042060370_204167888535405221_8563789186804792232_cb7b2f35af6424793624f0a5fe929e30" src="https://github.com/user-attachments/assets/dfda644f-1179-44e4-8d6f-8fd38d1b3bbc" />
 <img width="2560" height="1183" alt="1797042060347_204167888535405221_8563789186804792232_5dbfb29518031ab7ed18f24ac9031487" src="https://github.com/user-attachments/assets/a1c85205-59cb-4c2f-94a5-0de535eaa3cc" />
 <img width="2560" height="1183" alt="1797042060324_204167888535405221_8563789186804792232_9552cca4e070a1eca48f2ef540025581" src="https://github.com/user-attachments/assets/c565dbbc-64d4-4f44-8ade-3e9b879dc576" />
-<img width="2560" height="1183" alt="1797042060302_204167888535405221_8563789186804792232_1fcfb71670b6a27bca09ab7855b1ace1" src="https://github.com/user-attachments/assets/2b54934f-8c1e-4e34-94ce-a900b9f9bd7d" />
+
 
