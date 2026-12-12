@@ -1,2 +1,26 @@
 # DIGITAL-HiTESTER-3801-50
-DIGITAL HiTESTER handheld digital multimeter
+DIGITAL HiTESTER handheld digital multimeter 3801-50
+
+<img width="2560" height="1183" alt="1797042060279_204167888535405221_8563789186804792232_e1231a224070d8c912a2644b37430b3f" src="https://github.com/user-attachments/assets/e8d19095-5948-4385-95fd-314889bef30c" />
+<img width="2560" height="1183" alt="1797042060253_204167888535405221_8563789186804792232_96c2529bdd1139077fd2d58f73d526ae" src="https://github.com/user-attachments/assets/7170913d-6bb5-4c1f-92bf-d6afda92799f" />
+<img width="2560" height="1183" alt="1797042060228_204167888535405221_8563789186804792232_5dd4553ee5703949c096d12a3b64df81" src="https://github.com/user-attachments/assets/1e7f6804-969a-4eaa-a1dd-768689b86e09" />
+<img width="2560" height="1183" alt="1797042060206_204167888535405221_8563789186804792232_99646096e57faafb748df8ba1b6459c0" src="https://github.com/user-attachments/assets/cadd7e18-8a22-457e-bcf3-22b3742daa6e" />
+<img width="2560" height="1183" alt="1797042060182_204167888535405221_8563789186804792232_167771f8f603dafd0b2e13bb4ab10110" src="https://github.com/user-attachments/assets/0809bc7a-5617-4bd9-ad09-eaf31261c283" />
+<img width="2560" height="1183" alt="1797042060862_204167888535405221_8563789186804792232_f3783c371dedc33133de941525d21b19" src="https://github.com/user-attachments/assets/fe5a0c5d-6fb5-448f-97bd-1929da531c19" />
+<img width="2560" height="1183" alt="1797042060837_204167888535405221_8563789186804792232_9651d242d71c4365c132befef454ff78" src="https://github.com/user-attachments/assets/ece03fa1-3db1-42a3-93d4-4009ae52bee2" />
+<img width="2560" height="1183" alt="1797042060813_204167888535405221_8563789186804792232_1e161750be5b00aaac338cc1bf0ac2c9" src="https://github.com/user-attachments/assets/a4b6f450-f704-4c81-add3-414707f4c83c" />
+<img width="2560" height="1183" alt="1797042060790_204167888535405221_8563789186804792232_544813bfe612b40c7701c00eb4f4db9e" src="https://github.com/user-attachments/assets/92223375-b8ea-45d8-b14e-7d8d785084fc" />
+<img width="2560" height="1183" alt="1797042060766_204167888535405221_8563789186804792232_6356165b265e01de2f40ca74b0286438" src="https://github.com/user-attachments/assets/a89cbd6c-7e07-4a8f-98c2-0c5c9276945e" />
+<img width="1183" height="2560" alt="1797042060742_204167888535405221_8563789186804792232_8c4e6892fc0e436f4511d4b8c46b5e39" src="https://github.com/user-attachments/assets/9c753934-5d68-43e5-a120-cb3d305660be" />
+<img width="2560" height="1183" alt="1797042060715_204167888535405221_8563789186804792232_cc157d7bf28ecec9df0a3e5ab2d4b6b3" src="https://github.com/user-attachments/assets/09aff478-01ef-4d4f-9448-78dd9a430c95" />
+<img width="1183" height="2560" alt="1797042060506_204167888535405221_8563789186804792232_0cff677223e1118f7435cf88f97b893a" src="https://github.com/user-attachments/assets/5396754e-62da-4015-b9d7-a13a9ff9eca9" />
+<img width="1183" height="2560" alt="1797042060484_204167888535405221_8563789186804792232_ecfa34aa4f5738b097d2c68bfb2d6697" src="https://github.com/user-attachments/assets/13695782-8ae4-48f1-a329-77690d5ef977" />
+<img width="1183" height="2560" alt="1797042060461_204167888535405221_8563789186804792232_eab8add324e7a388e57e2999b66cbce2" src="https://github.com/user-attachments/assets/1731b790-db14-4b63-9520-0a0e72ba43bf" />
+<img width="2560" height="1183" alt="1797042060439_204167888535405221_8563789186804792232_1ee1b4987b79dcc34398a521a9d9afb6" src="https://github.com/user-attachments/assets/823aa64d-eb8c-48f4-9868-deef5570b22b" />
+<img width="2560" height="1183" alt="1797042060416_204167888535405221_8563789186804792232_8d334aebdfcedf714f78aff9173ebb13" src="https://github.com/user-attachments/assets/93030dcc-018c-4e5f-8f2e-ca6d9cc04f62" />
+<img width="2560" height="1183" alt="1797042060393_204167888535405221_8563789186804792232_2f601a9bb8761d1259eee103ddd34747" src="https://github.com/user-attachments/assets/0753a121-279f-4bb0-940a-f9fd6e555e6d" />
+<img width="2560" height="1183" alt="1797042060370_204167888535405221_8563789186804792232_cb7b2f35af6424793624f0a5fe929e30" src="https://github.com/user-attachments/assets/dfda644f-1179-44e4-8d6f-8fd38d1b3bbc" />
+<img width="2560" height="1183" alt="1797042060347_204167888535405221_8563789186804792232_5dbfb29518031ab7ed18f24ac9031487" src="https://github.com/user-attachments/assets/a1c85205-59cb-4c2f-94a5-0de535eaa3cc" />
+<img width="2560" height="1183" alt="1797042060324_204167888535405221_8563789186804792232_9552cca4e070a1eca48f2ef540025581" src="https://github.com/user-attachments/assets/c565dbbc-64d4-4f44-8ade-3e9b879dc576" />
+<img width="2560" height="1183" alt="1797042060302_204167888535405221_8563789186804792232_1fcfb71670b6a27bca09ab7855b1ace1" src="https://github.com/user-attachments/assets/2b54934f-8c1e-4e34-94ce-a900b9f9bd7d" />
+
